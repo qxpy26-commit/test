@@ -1,0 +1,252 @@
+body, html{scroll-behavior: smooth;}
+
+.wrap{
+    display: flex;
+    margin-top: 110px;
+}
+
+.left{
+    width: 260px;
+    padding: 20px 70px;
+    box-sizing: border-box;
+}
+
+.left .list{
+    position: sticky;
+    top: 80px;
+}
+
+.left .list li{
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    white-space: nowrap;
+    transition: 1s;
+}
+
+.right{
+    width: calc(100% - 260px);
+    padding-right: 70px;
+}
+
+/*카드뉴스*/
+.card .container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.card h5{
+    margin-bottom: 10px;
+}
+
+/*배너*/
+.banner .container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.banner h5{
+    margin-bottom: 10px;
+}
+
+/*포스터*/
+.poster .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.poster h5{
+    margin-bottom: 10px;
+}
+
+/*이벤트디자인*/
+.sns .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.sns h5{
+    margin-bottom: 10px;
+}
+
+/*상세페이지*/
+.detail .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.detail .item .img-box{
+    cursor: pointer;
+}
+
+.detail h5{
+    margin-bottom: 10px;
+}
+
+/* 썸네일 */
+.thumbnail .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.thumbnail h5{
+    margin-bottom: 10px;
+}
+
+/*웹사이트 */
+.website .container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 100px;
+}
+
+.website .img-box{
+    transition: 1s;
+}
+
+.website .img-box:hover{
+    filter: brightness(0.9);
+}
+
+.website .img-box a{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%,0);
+    background-color: #8D7D6E;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 30px;
+    transition: 1s;
+    display: none;
+}
+
+.website .img-box:hover a{
+    display: block;
+}
+
+.website .item:first-child .img-box a:first-of-type {
+    left: 38%;
+}
+
+.website .item:first-child .img-box a:last-of-type {
+    left: 66%;
+}
+
+.website .item:not(:first-child) .img-box a {
+    left: 50%;
+}
+
+.website h5{
+    margin-bottom: 10px;
+}
+
+.website p{
+    word-break: keep-all;
+}
+
+
+/*상세페이지 팝업*/
+.pop{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+.pop .bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.7;
+}
+
+.pop .cont{
+    width: 500px;
+    height: 800px;
+    margin: 0 auto;
+    overflow: auto;
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translate(-50%,0);
+}
+
+.pop .x-btn{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* 헤더 */
+header{
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    width: 100%;
+    height: 70px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+
+
+header .menu{
+    display: flex;
+    gap: 30px;
+}
+
+header .sub{
+    border: 1px solid #6B402D;
+    position: absolute;
+            top: 130%;
+            left: -25px;
+            width: 150px;
+            background-color: white;
+            color: #6B402D;
+            line-height: 28px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        header .menu-li:hover {
+            font-weight: 700;
+        }
+
+    
+        header .menu-li:hover .sub{
+            font-weight: 400;
+            color: #6B402D;
+        }
+
+        header .sub-li:hover{
+            color: #C7DDD2;
+            font-weight: 700;
+        }
+
+        header .sub{
+            display: none;
+        }

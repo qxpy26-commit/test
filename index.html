@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이민경 | 포트폴리오</title>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.css" />
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
+        @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+
+
+        * {
+            padding: 0;
+            margin: 0;
+            position: relative;
+        }
+
+        img {
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        body {
+            font-family: "pretendard", sans-serif;
+            ;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: "Climate Crisis", sans-serif;
+            font-size: 150px;
+        }
+
+        h2 {
+            font-size: 70px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        h4 {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        h6 {
+            font-size: 14px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 26px;
+        }
+
+        li {
+            font-size: 14px;
+            line-height: 26px;
+        }
+
+        .fp-watermark {
+            display: none;
+        }
+
+        .btn {
+            border: 1px solid #DAC1B7;
+            background-color: #EAE1D8;
+            color: #6B402D;
+            border-radius: 30px;
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        /* 헤더 */
+        header {
+            color: #555;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 60px;
+            width: 100%;
+            height: 70px;
+            box-sizing: border-box;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        header .menu {
+            display: flex;
+            gap: 30px;
+            padding-right: 15px;
+        }
+
+        header .ham {
+            display: none;
+        }
+
+        header .sub {
+            border: 1px solid #6B402D;
+            position: absolute;
+            top: 130%;
+            left: -25px;
+            width: 150px;
+            background-color: white;
+            color: #6B402D;
+            line-height: 40px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        header .menu-li:hover {
+            font-weight: 700;
+        }
+
+
+        header .menu-li:hover .sub {
+            font-weight: 400;
+            color: #6B402D;
+        }
+
+        header .sub-li:hover {
+            color: #C7DDD2;
+            font-weight: 700;
+        }
+
+        header .sub {
+            display: none;
+        }
+
+        @media(max-width:1000px) {
+            header {
+                padding: 30px;
+            }
+
+            header .menu {
+                display: none;
+            }
+
+            header .ham {
+                display: block;
+            }
+        }
+
+        /* 표지 */
+        .section1 {
+            align-items: center;
+            background-color: #F7F3EB;
+        }
+
+        .section1 h1 {
+            font-size: 7vw;
+            line-height: 130px;
+            text-align: center;
+            color: rgba(199, 221, 210, 0.9);
+            margin-top: 20px;
+            margin-bottom: 80px;
+        }
+
+        .section1 .text1 {
+            display: flex;
+            gap: 10px;
+        }
+
+        .section1 h6 {
+            font-size: 18px;
+            font-weight: 300;
+            color: #6B402D;
+        }
+
+        .section1 .text2 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 10px;
+            row-gap: 16px;
+            max-width: 800px;
+            width: 80%;
+        }
+
+        .section1 .text2 .key {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid #DAC1B7;
+            background-color: #EAE1D8;
+            color: #6B402D;
+            border-radius: 30px;
+        }
+
+        @media(max-width:500px) {
+            .section1 h1 {
+                font-size: 15vw;
+                line-height: 10px;
+            }
+        }
+
+        @media(max-width:1000px) {
+            .section1 h1 {
+                font-size: 15vw;
+                line-height: 130px;
+            }
+        }
+
+        /* 어바웃 미 */
+        .section2 {
+            padding: 80px;
+        }
+
+        .section2 h3 {
+            color: #6B402D;
+            margin-bottom: 40px;
+        }
+
+        .section2 .container {
+            max-width: 1500px;
+            margin: 0 auto;
+            margin-top: 20px;
+            height: 100%;
+            box-sizing: border-box;
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 50px;
+            color: #6B402D;
+        }
+
+        .section2 .item {
+            padding: 30px;
+        }
+
+        .section2 .item1 {
+            grid-column: 2 span;
+            grid-row: 2 span;
+            display: flex;
+            align-items: baseline;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .section2 .item1 h2 {
+            font-size: 50px;
+            color: #C7DDD2;
+            font-weight: 700;
+        }
+
+        .section2 .item1 h4 {
+            line-height: 26px;
+        }
+
+        .section2 .item2, .item3, .item4 {
+            transform: translateY(78px);
+        }
+
+
+        .section2 .item2 {
+            grid-column: 2 span;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .section2 .technical {
+            width: 100%;
+        }
+
+        .section2 .item2 .skill {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 30px 0;
+        }
+
+        .section2 .item2 h4 {
+            width: 100px;
+        }
+
+        .section2 .item2 .bar {
+            background-color: #EAE1D8;
+            border-radius: 10px;
+            width: calc(100% - 200px);
+            height: 15px;
+            overflow: hidden;
+        }
+
+        .section2 .item2 .color {
+            width: 0;
+            height: 100%;
+            background-image: linear-gradient(#C7DDD2 40%, #EAE1D8);
+        }
+
+        .section2 .num::after {
+            content: '%';
+        }
+
+        @media(max-width:1000px) {
+            .section2 {
+                height: auto !important;
+                display: block;
+                padding: 30px;
+                min-height: auto !important;
+            }
+
+            .section2 .container {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                height: auto;
+                gap: 20px;
+            }
+
+            .section2 .item {
+                grid-column: auto;
+                grid-row: auto;
+            }
+        }
+
+        /* 웹 프로젝트 */
+        .section3 {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            color: #6B402D;
+        }
+
+        .section3 .text-box {
+            width: 650px;
+            padding: 90px;
+            box-sizing: border-box;
+        }
+
+        .section3 .text1 {
+            display: flex;
+        }
+
+        .section3 .text-box h2 {
+            color: #C7DDD2;
+        }
+
+        .section3 .btn {
+            margin-top: 20px;
+            margin-bottom: 70px;
+        }
+
+        .section3 .text2 h4,
+        .text3 h4 {
+            font-weight: 700;
+            font-size: 20px;
+            padding-bottom: 10px;
+        }
+
+        .section3 .text-box p {
+            padding-bottom: 20px;
+            word-break: keep-all;
+        }
+
+        .section3 h5 {
+            border-bottom: 1px solid #6B402D;
+            width: 100px;
+            margin-bottom: 50px;
+            padding-bottom: 3px;
+        }
+
+        .section3 .img-box {
+            width: 1000px;
+        }
+
+        .section3 .img-box img {
+            width: 1000px;
+        }
+
+        @media(max-width:1000px) {
+            .section3 {
+                display: block;
+                height: auto !important;
+                min-height: auto !important;
+            }
+
+            .section3 .text-box {
+                width: 90%;
+                padding: 0;
+                margin: 0 auto;
+                margin-top: 60px;
+            }
+
+            .section3 .text-box h2 {
+                font-size: 50px;
+            }
+
+            .section3 .img-box {
+                width: 90%;
+                margin: 0 auto;
+                margin-bottom: 70px;
+            }
+
+            .section3 .img-box img {
+                width: 100%;
+            }
+
+            .section3 .btn {
+                padding-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="fullpage">
+        <!-- 표지 -->
+        <div class="section section1" data-anchor="s1">
+            <div class="text1">
+                <h6>UIUX</h6>
+                <h6>WEB DESIGN</h6>
+            </div>
+            <h1>port<br>folio</h1>
+            <div class="text2">
+                <div class="key">피그마</div>
+                <div class="key">포토샵</div>
+                <div class="key">일러스트레이터</div>
+                <div class="key">html</div>
+                <div class="key">css</div>
+                <div class="key">웹디자인</div>
+                <div class="key">카페24</div>
+            </div>
+        </div>
+
+        <!-- 어바웃 미 -->
+        <div class="section section2" data-anchor="s2">
+            <div class="container">
+                <div class="item item1">
+                    <h2>흐름을 살피고,<br>머무를 화면을 만드는 디자이너</h2>
+                    <h4>디자인을 시작할 때 가장 먼저 보는 것은 사용자의 흐름입니다.<br><br>
+                        처음 온 사람은 화면을 오래 기다려주지 않습니다.<br>
+                        만든 사람에게는 익숙한 흐름이 보는 사람에게는 당연하지 않기 때문에 <br>
+                        저는 사용자가 어디에서 멈출지부터 떠올립니다.<br>
+                        설명이 없어도 다음 행동을 알 수 있는 화면을 만들어 가겠습니다.<br><br>
+
+                        브랜드의 인상이 모든 화면에서 일관되게 전해지고
+                        사용자가 편하게 머물 수 있도록, <br>작은 부분까지 살피며 디자인하겠습니다.
+                    </h4>
+                </div>
+
+                <div class="item item2">
+                    <div class="technical">
+                        <h3>technical skill</h3>
+                        <div class="group">
+                            <div class="skill skill-1">
+                                <h4>figma</h4>
+                                <div class="bar">
+                                    <div class="color color1"></div>
+                                </div>
+                                <div class="num num1">s</div>
+                            </div>
+                            <div class="skill skill-2">
+                                <h4>photoshop</h4>
+                                <div class="bar">
+                                    <div class="color color2"></div>
+                                </div>
+                                <div class="num num2">s</div>
+                            </div>
+                            <div class="skill skill-3">
+                                <h4>Illustrator</h4>
+                                <div class="bar">
+                                    <div class="color color3"></div>
+                                </div>
+                                <div class="num num3">s</div>
+                            </div>
+                            <div class="skill skill-4">
+                                <h4>html</h4>
+                                <div class="bar">
+                                    <div class="color color4"></div>
+                                </div>
+                                <div class="num num4">s</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item item3">
+                    <h3>education</h3>
+                    <h4>[디지털디자인]<br> UI/UX 프론트엔드 반응형 웹디자인 <br>& 웹퍼블리셔 양성과정 </h4>
+                </div>
+
+                <div class="item item4">
+                    <h3>certificate</h3>
+                    <h4>컴퓨터활용능력 2급</h4><br>
+                    <h4>전산회계 1급</h4><br>
+                    <h4>전산세무 2급</h4><br>
+                    <h4>fat 1급</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- 웹 프로젝트 -->
+        <div class="section section3" data-anchor="s3">
+            <div class="text-box">
+                <div class="text1">
+                    <h4>renewal design</h4>
+                </div>
+                <h2>chakkan</h2>
+                <div class="btn-group">
+                    <a href="https://www.figma.com/proto/Oq3pAlIREI8NgA7IYtcWPp/%EC%B0%A9%ED%95%9C%EA%B5%AC%EB%91%90?node-id=308-614&viewport=148%2C663%2C0.13&t=jmlXLg5qyP838deq-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=308%3A614&page-id=171%3A14"
+                        class="btn" target="_blank">피그마 바로가기</a>
+                </div>
+                <div class="text2">
+                    <h4>개요</h4>
+                    <p>
+                        기존 사이트의 단순한 상품 진열 중심 구성에서 벗어나 브랜드의 아이덴티티를 효과적으로 전달할 수 있도록 디자인했습니다. 메인 비주얼과 상품 카테고리, 신상품, 오프라인 매장
+                        등 다양한 정보를 추가하여 콘텐츠 구성을 확장했습니다. 이를 통해 방문자가 메인 페이지에서 브랜드의 특징과 분위기를 자연스럽게 이해하고 상품 탐색부터 브랜드 경험까지 이어질
+                        수 있도록 구성했습니다.
+                    </p>
+                    <h5>기획안 자세히 보기</h5>
+                </div>
+                <div class="text3">
+                    <h4>작업도구</h4>
+                    <p>figma</p>
+                </div>
+            </div>
+            <div class="img-box">
+                <img src="img/착한구두 썸네일.png" alt="">
+            </div>
+        </div>
+
+        <div class="section section3" data-anchor="s4">
+            <div class="text-box">
+                <div class="text1">
+                    <h4>renewal design</h4>
+                </div>
+                <h2>snow peak</h2>
+                <div class="btn-group">
+                    <a href="https://www.figma.com/proto/wU5nQV5Srp9VoIzzELiJJG/%EC%8A%A4%EB%85%B8%EC%9A%B0%ED%94%BC%ED%81%AC?node-id=307-946&viewport=895%2C401%2C0.22&t=hBPQuXFJZfMFbPBy-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=307%3A946&page-id=249%3A351"
+                        class="btn" target="_blank">피그마 바로가기</a>
+                </div>
+                <div class="text2">
+                    <h4>개요</h4>
+                    <p>
+                        기존 사이트는 유사한 레이아웃이 반복되어 다소 단조로운 느낌을 주었습니다. 이러한 점을 개선하기 위해 전체적인 디자인을 리뉴얼했습니다. 풀사이징 레이아웃을 적용해 상품
+                        진열과
+                        화보 비주얼을 강조하고, 다양한 레이아웃 구성을 통해 시각적 변화를 주었습니다. 이를 통해 콘텐츠가 더욱 돋보이고 방문자의 시선을 사로잡을 수 있도록 디자인했습니다.
+                    </p>
+                    <h5>기획안 자세히 보기</h5>
+                </div>
+                <div class="text3">
+                    <h4>작업도구</h4>
+                    <p>figma</p>
+                </div>
+            </div>
+            <div class="img-box">
+                <img src="img/스노우피크 썸네일.png" alt="">
+            </div>
+        </div>
+
+        <div class="section section3" data-anchor="s5">
+            <div class="text-box">
+                <div class="text1">
+                    <h4>renewal design</h4>
+                </div>
+                <h2>archiveapke</h2>
+                <div class="btn-group">
+                    <a href="https://archiveapke.netlify.app" class="btn" target="_blank">퍼블리싱 바로가기</a>
+                </div>
+                <div class="text2">
+                    <h4>개요</h4>
+                    <p>
+                        기존 사이트의 메인 페이지의 제한적인 콘텐츠 구성과 레이아웃으로 부족한 정보를 개선해보고자 디자인했습니다. 상품 진열 뿐만 아니라 멤버쉽 혜택, 브랜드 스토리 및 새로운
+                        소식 등 다양한 콘텐츠를 추가하여 브랜드에 대한 정보가 부족한 방문자도 메인 페이지를 통해 브랜드의 특징과 혜택을 쉽게 이해할 수 있도록 구성하여 디자인했습니다.
+                    </p>
+                    <h5>기획안 자세히 보기</h5>
+                </div>
+                <div class="text3">
+                    <h4>작업도구</h4>
+                    <p>html css</p>
+                </div>
+            </div>
+            <div class="img-box">
+                <img src="img/아카이브앱크 썸네일.png" alt="">
+            </div>
+        </div>
+
+        <!-- 유도페이지 -->
+        <div class="section section3" data-anchor="s6">
+            <div class="text-box">
+                <div class="text text1">g</div>
+                <div class="text text2">r</div>
+                <div class="text text3">a</div>
+                <div class="text text4">p</div>
+                <div class="text text5">h</div>
+                <div class="text text6">i</div>
+                <div class="text text7">c</div>
+            </div>
+            <div class="img-box img-box1">
+                <img src="" alt="">
+            </div>
+            <div class="img-box img-box2">
+                <img src="" alt="">
+            </div>
+            <div class="img-box img-box3">
+                <img src="" alt="">
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <h3>이민경의 portfolio</h3>
+        </div>
+        <ul class="menu">
+            <li><a href="#s1">home</a></li>
+            <li><a href="#s2">about me</a></li>
+            <li class="menu-li">
+                <a href="#s3">web project</a>
+                <ul class="sub">
+                    <li class="sub-li"><a href="#s3">chakkan</a></li>
+                    <li class="sub-li"><a href="#s4">snow peak</a></li>
+                    <li class="sub-li"><a href="#s5">archiveapke</a></li>
+                </ul>
+            </li>
+            <li><a href="graphic.html">graphic</a></li>
+        </ul>
+        <div class="ham"><i class="fa-solid fa-bars"></i></div>
+    </header>
+
+</body>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.js"></script>
+<script type="text/javascript">
+    var 목표치, 동작시간
+
+
+    /*풀페이지*/
+    var myFullpage = $('#fullpage').fullpage({
+        scrollOverflow: 0,      //한 섹션 안에 스크롤이 안 생기도록     **필수
+        navigation: 1,          //오른쪽 인디케이트
+        scrollingSpeed: 1000,    //섹션 넘어가는 속도
+        responsiveWidth: 800,     //너비가 800 이하일 때는 휠 없이 스크롤 되도록
+        afterLoad: function (a, b) {
+            if (b.index == 1) {       //휠 순번에 있을 때
+                넘버함수1(88, 3800)  //넘버함수 실행 > %높은 게 시간 더 크게해서 늦게 도착하도록
+                넘버함수2(80, 3500)  //넘버함수 실행
+                넘버함수3(80, 3500)  //넘버함수 실행
+                넘버함수4(70, 3000)  //넘버함수 실행
+            } else {                  //순번1이 아닐 때
+                $('.num').stop(1, 1) //즉시 
+                $('.num').prop('val', 0).text('0'); //다시 0값으로
+                $('.color').stop(1, 1)
+                $('.color').width(0)
+            }
+        }
+    });
+
+
+    /*스킬*/
+    function 넘버함수1(목표치, 동작시간) {
+        $('.color1').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.num1').animate(
+            { val: 목표치 },
+            {
+                duration: 동작시간,
+                start: function () { $('.num1').text(0) },
+                step: function () { $('.num1').text(Math.floor(this.val)) },
+                complete: function () { $('.num1').text(목표치) }
+            }
+        )
+    }
+
+    function 넘버함수2(목표치, 동작시간) {
+        $('.color2').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.num2').animate(
+            { val: 목표치 },
+            {
+                duration: 동작시간,
+                start: function () { $('.num2').text(0) },
+                step: function () { $('.num2').text(Math.floor(this.val)) },
+                complete: function () { $('.num2').text(목표치) }
+            }
+        )
+    }
+
+    function 넘버함수3(목표치, 동작시간) {
+        $('.color3').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.num3').animate(
+            { val: 목표치 },
+            {
+                duration: 동작시간,
+                start: function () { $('.num3').text(0) },
+                step: function () { $('.num3').text(Math.floor(this.val)) },
+                complete: function () { $('.num3').text(목표치) }
+            }
+        )
+    }
+
+    function 넘버함수4(목표치, 동작시간) {
+        $('.color4').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.num4').animate(
+            { val: 목표치 },
+            {
+                duration: 동작시간,
+                start: function () { $('.num4').text(0) },
+                step: function () { $('.num4').text(Math.floor(this.val)) },
+                complete: function () { $('.num4').text(목표치) }
+            }
+        )
+    }
+
+    /*헤더 웹프로젝트*/
+    /*메뉴리스트*/
+    $('.menu-li').mouseenter(function () {
+        $(this).find('.sub').stop().slideDown()
+    })
+    $('.menu-li').mouseleave(function () {
+        $(this).find('.sub').stop().slideUp()
+    })
+</script>
+
+</html>
